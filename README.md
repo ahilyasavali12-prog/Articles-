@@ -7,4 +7,4 @@ AI in Security: Practical applications of Machine Learning for threat detection.
 
 Cloud Architecture: Hands-on guides for AWS and secure deployments.
 
-👉 Read my latest stories on Medium   
+👉 Read my latest stories on Medium       
